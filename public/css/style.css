@@ -1,0 +1,43 @@
+:root {
+    --olive: #46562a;
+    --olive-dark: #333f1e;
+    --sumac: #9a2b34;
+}
+
+body {
+    font-family: 'Cairo Variable', Tahoma, sans-serif;
+    background: #f7f8f3;
+    color: #23281a;
+}
+
+main a:not(.btn) { color: var(--olive); font-weight: 600; }
+
+/* شريط التنقل والتذييل */
+.site-nav { background: var(--olive-dark); }
+.site-nav .nav-link { color: #dfe5d0; }
+.site-nav .nav-link:hover { color: #fff; }
+.site-nav .nav-link.active { color: #fff; font-weight: 700; text-decoration: underline; text-underline-offset: .5rem; text-decoration-thickness: 2px; }
+.site-footer { background: var(--olive-dark); color: #dfe5d0; }
+
+/* الرئيسية والصفحات النصية */
+.hero { background: var(--olive); color: #fff; padding: 6rem 0; }
+.hero h1 { font-size: clamp(2rem, 6vw, 3.5rem); }
+.hero .lead { max-width: 36rem; margin-bottom: 2rem; }
+.page-text { max-width: 760px; }
+.table { --bs-table-bg: transparent; }
+.table th[scope="row"] { width: 9rem; }
+
+/* الأزرار والشارات */
+.btn-olive { background: var(--olive); color: #fff; }
+.btn-olive:hover { background: var(--olive-dark); color: #fff; }
+.btn-outline-olive { border-color: var(--olive); color: var(--olive); }
+.btn-outline-olive:hover { background: var(--olive); color: #fff; }
+.badge-olive { background: var(--olive); }
+.badge-sumac { background: var(--sumac); }
+
+/* بطاقات الأطباق */
+.dish-card { border: 1px solid #d9dfca; }
+.dish-first { border: 2px solid var(--olive); }
+.dish-number { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: #e6ebd8; color: var(--olive-dark); font-weight: 700; }
+
+.error-code { font-size: 6rem; font-weight: 800; line-height: 1.2; color: var(--olive); }
